@@ -31,7 +31,7 @@ export default function Hero() {
             <h1 className="mt-8 text-5xl font-semibold tracking-tight text-white sm:text-6xl lg:text-7xl">
               Ayush Garg
               <span className="block bg-gradient-to-r from-sky-300 via-white to-violet-300 bg-clip-text text-transparent">
-                Product-focused <br />Full Stack Engineer
+                Product-focused <br />Full Stack Developer
               </span>
             </h1>
 

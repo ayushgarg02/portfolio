@@ -19,7 +19,7 @@ export default function Navbar() {
           </span>
           <div>
             <p className="text-base font-semibold text-white">Ayush Garg</p>
-            <p className="text-xs text-slate-400">Full Stack Engineer</p>
+            <p className="text-xs text-slate-400">Full Stack Developer</p>
           </div>
         </a>
 

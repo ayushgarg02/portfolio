@@ -20,7 +20,7 @@ export default function ProfileImage({ className = "" }: { className?: string })
       </div>
 
       <span className="pointer-events-none absolute -bottom-3 hidden rounded-full bg-white/5 px-3 py-1 text-xs text-slate-200 sm:block">
-        Ayush Garg — Full Stack Engineer
+        Ayush Garg — Full Stack Developer 
       </span>
     </div>
   );
